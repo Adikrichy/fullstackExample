@@ -1,4 +1,4 @@
-# React + TypeScript Проект - Главы 8-9
+# React + TypeScript Проект - Главы 8-10
 
 Студенческий проект по изучению React и TypeScript с примерами из книги.
 
@@ -13,8 +13,9 @@ npm run dev
 
 ## 📚 Что внутри?
 
-### 7 компонентов с примерами:
+### 10 компонентов с примерами:
 
+**Главы 8-9:**
 1. **Counter** - счетчик (useState hook)
 2. **useEffect** - побочные эффекты и ссылки
 3. **List** - отображение списков
@@ -22,6 +23,11 @@ npm run dev
 5. **Form** - формы и валидация
 6. **Conditional** - условный рендеринг (login/logout)
 7. **Context** - глобальное состояние без props
+
+**Глава 10 (REST API):**
+8. **Weather API** - OpenWeather API с fetch
+9. **GitHub Search** - GitHub API с Axios
+10. **React Query** - TanStack Query пример
 
 ## 🎯 Основные концепции
 
@@ -42,10 +48,19 @@ npm run dev
 - Типы для state
 - Типы для ref
 
+**REST API (Глава 10):**
+- Promises и async/await
+- Fetch API для HTTP запросов
+- Axios библиотека
+- React Query (TanStack Query)
+- Обработка ошибок и race conditions
+- Работа с OpenWeather и GitHub API
+
 ## 📖 Документация
 
 - **ANSWERS.md** - ответы на вопросы из всех глав книги
 - **EXPLANATION.md** - подробное объяснение функционалов с примерами
+- **README_CHAPTER10.md** - подробная документация по работе с REST API (Глава 10)
 
 ## 🎨 Дизайн
 
@@ -106,10 +121,20 @@ interface Car {
 3. Кликай на кнопки навигации
 4. Смотри разные примеры
 5. Читай ANSWERS.md для ответов на вопросы
+6. Читай README_CHAPTER10.md для работы с REST API
+
+## 🔗 Дополнительно
+
+- **README_CHAPTER10.md** - полная документация по главе 10 (REST API)
+  - Установка зависимостей (axios, react-query)
+  - Примеры использования всех компонентов
+  - API документация
+  - Обработка ошибок
+  - Советы и best practices
 
 ---
 
-**Сделано для изучения React + TypeScript 🎓**
+**Сделано для изучения React + TypeScript + REST API 🎓**
 
 
 

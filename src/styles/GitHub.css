@@ -1,0 +1,222 @@
+.github-container {
+  padding: 20px;
+  text-align: center;
+}
+
+.github-input-group {
+  display: flex;
+  gap: 15px;
+  margin: 30px 0;
+  justify-content: center;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.github-input {
+  padding: 15px 20px;
+  font-size: 16px;
+  border: 2px solid #00d4ff;
+  border-radius: 12px;
+  background: rgba(0, 212, 255, 0.1);
+  color: #00d4ff;
+  min-width: 300px;
+  max-width: 500px;
+  flex: 1;
+  transition: all 0.3s ease;
+}
+
+.github-input::placeholder {
+  color: rgba(0, 212, 255, 0.5);
+}
+
+.github-input:focus {
+  outline: none;
+  border-color: #00ff88;
+  background: rgba(0, 255, 136, 0.15);
+  box-shadow: 0 0 20px rgba(0, 255, 136, 0.3);
+}
+
+.github-button {
+  padding: 15px 30px;
+  font-size: 16px;
+  font-weight: 600;
+  border: 2px solid #00d4ff;
+  border-radius: 12px;
+  background: rgba(0, 212, 255, 0.2);
+  color: #00d4ff;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.github-button:hover:not(:disabled) {
+  background: rgba(0, 255, 136, 0.3);
+  border-color: #00ff88;
+  color: #00ff88;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0, 255, 136, 0.4);
+}
+
+.github-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.github-table-container {
+  margin-top: 30px;
+  overflow-x: auto;
+  border-radius: 15px;
+  border: 2px solid rgba(0, 212, 255, 0.3);
+  background: rgba(0, 0, 0, 0.3);
+}
+
+.github-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.github-table thead {
+  background: rgba(0, 212, 255, 0.2);
+}
+
+.github-table th {
+  padding: 15px 20px;
+  color: #00d4ff;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  border-bottom: 2px solid #00d4ff;
+}
+
+.github-table td {
+  padding: 15px 20px;
+  color: rgba(255, 255, 255, 0.9);
+  border-bottom: 1px solid rgba(0, 212, 255, 0.2);
+}
+
+.github-table tbody tr {
+  transition: all 0.3s ease;
+}
+
+.github-table tbody tr:hover {
+  background: rgba(0, 212, 255, 0.1);
+  transform: scale(1.01);
+}
+
+.github-table a {
+  color: #00ff88;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  word-break: break-all;
+}
+
+.github-table a:hover {
+  color: #00d4ff;
+  text-shadow: 0 0 10px rgba(0, 212, 255, 0.5);
+  text-decoration: underline;
+}
+
+.github-loading {
+  margin-top: 40px;
+  font-size: 20px;
+  color: #00d4ff;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.github-error {
+  margin-top: 20px;
+  padding: 15px;
+  background: rgba(255, 107, 107, 0.2);
+  border: 2px solid #ff6b6b;
+  border-radius: 12px;
+  color: #ff6b6b;
+  font-weight: 600;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.github-no-data {
+  margin-top: 30px;
+  font-size: 18px;
+  color: rgba(0, 212, 255, 0.7);
+  font-style: italic;
+}
+
+.github-info {
+  margin: 20px 0;
+  color: rgba(0, 212, 255, 0.8);
+  font-size: 14px;
+}
+
+@media (prefers-color-scheme: light) {
+  .github-input {
+    border-color: #0066cc;
+    background: rgba(0, 102, 204, 0.1);
+    color: #0066cc;
+  }
+  
+  .github-input:focus {
+    border-color: #00aa66;
+    background: rgba(0, 170, 102, 0.15);
+  }
+  
+  .github-button {
+    border-color: #0066cc;
+    background: rgba(0, 102, 204, 0.2);
+    color: #0066cc;
+  }
+  
+  .github-button:hover:not(:disabled) {
+    background: rgba(0, 170, 102, 0.3);
+    border-color: #00aa66;
+    color: #00aa66;
+  }
+  
+  .github-table-container {
+    border-color: rgba(0, 102, 204, 0.3);
+    background: rgba(255, 255, 255, 0.1);
+  }
+  
+  .github-table thead {
+    background: rgba(0, 102, 204, 0.2);
+  }
+  
+  .github-table th {
+    color: #0066cc;
+    border-bottom-color: #0066cc;
+  }
+  
+  .github-table td {
+    color: #1a1a1a;
+    border-bottom-color: rgba(0, 102, 204, 0.2);
+  }
+  
+  .github-table tbody tr:hover {
+    background: rgba(0, 102, 204, 0.1);
+  }
+  
+  .github-table a {
+    color: #00aa66;
+  }
+  
+  .github-table a:hover {
+    color: #0066cc;
+  }
+  
+  .github-loading {
+    color: #0066cc;
+  }
+  
+  .github-no-data {
+    color: rgba(0, 102, 204, 0.7);
+  }
+  
+  .github-info {
+    color: rgba(0, 102, 204, 0.8);
+  }
+}
+
