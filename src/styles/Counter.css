@@ -1,0 +1,153 @@
+.counter-container {
+  padding: 20px;
+  text-align: center;
+}
+
+.counter-display {
+  font-size: 48px;
+  font-weight: 700;
+  color: #00d4ff;
+  margin: 40px 0;
+  padding: 30px 40px;
+  background: rgba(0, 212, 255, 0.1);
+  border-radius: 20px;
+  border: 3px solid #00d4ff;
+  display: inline-block;
+  min-width: 250px;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  text-shadow: 0 0 20px rgba(0, 212, 255, 0.5);
+  box-shadow: 0 0 30px rgba(0, 212, 255, 0.3);
+  letter-spacing: 2px;
+}
+
+.counter-display:hover {
+  transform: scale(1.08) rotate(2deg);
+  border-color: #00ff88;
+  color: #00ff88;
+  box-shadow: 0 0 50px rgba(0, 255, 136, 0.5);
+  text-shadow: 0 0 30px rgba(0, 255, 136, 0.7);
+}
+
+.button-group {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  margin: 40px 0;
+  flex-wrap: wrap;
+}
+
+.counter-button {
+  padding: 15px 30px;
+  font-size: 16px;
+  font-weight: 600;
+  border: 2px solid #00d4ff;
+  border-radius: 15px;
+  background: rgba(0, 212, 255, 0.15);
+  color: #00d4ff;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 4px 15px rgba(0, 212, 255, 0.3);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  position: relative;
+  overflow: hidden;
+}
+
+.counter-button::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0;
+  height: 0;
+  border-radius: 50%;
+  background: rgba(0, 212, 255, 0.3);
+  transform: translate(-50%, -50%);
+  transition: width 0.6s, height 0.6s;
+}
+
+.counter-button:hover::before {
+  width: 300px;
+  height: 300px;
+}
+
+.counter-button:hover {
+  transform: translateY(-3px) scale(1.05);
+  border-color: #00ff88;
+  color: #00ff88;
+  box-shadow: 0 8px 25px rgba(0, 255, 136, 0.5);
+  background: rgba(0, 255, 136, 0.2);
+}
+
+.counter-button:active {
+  transform: translateY(-1px) scale(1.02);
+}
+
+.counter-button > span {
+  position: relative;
+  z-index: 1;
+}
+
+.counter-button.reset {
+  border-color: #ff6b6b;
+  color: #ff6b6b;
+  background: rgba(255, 107, 107, 0.15);
+  box-shadow: 0 4px 15px rgba(255, 107, 107, 0.3);
+}
+
+.counter-button.reset::before {
+  background: rgba(255, 107, 107, 0.3);
+}
+
+.counter-button.reset:hover {
+  border-color: #ff4444;
+  color: #ff4444;
+  box-shadow: 0 8px 25px rgba(255, 68, 68, 0.5);
+  background: rgba(255, 68, 68, 0.2);
+}
+
+.counter-button.decrement {
+  border-color: #ff6b6b;
+  color: #ff6b6b;
+  background: rgba(255, 107, 107, 0.15);
+  box-shadow: 0 4px 15px rgba(255, 107, 107, 0.3);
+}
+
+.counter-button.decrement::before {
+  background: rgba(255, 107, 107, 0.3);
+}
+
+.counter-button.decrement:hover {
+  border-color: #ff4444;
+  color: #ff4444;
+  box-shadow: 0 8px 25px rgba(255, 68, 68, 0.5);
+  background: rgba(255, 68, 68, 0.2);
+}
+
+@media (prefers-color-scheme: light) {
+  .counter-display {
+    color: #0066cc;
+    background: rgba(0, 102, 204, 0.1);
+    border-color: #0066cc;
+    text-shadow: none;
+    box-shadow: 0 0 30px rgba(0, 102, 204, 0.2);
+  }
+  
+  .counter-display:hover {
+    border-color: #00aa66;
+    color: #00aa66;
+    box-shadow: 0 0 50px rgba(0, 170, 102, 0.3);
+  }
+  
+  .counter-button {
+    border-color: #0066cc;
+    color: #0066cc;
+    background: rgba(0, 102, 204, 0.1);
+  }
+  
+  .counter-button:hover {
+    border-color: #00aa66;
+    color: #00aa66;
+  }
+}
+

@@ -1,0 +1,35 @@
+.list-container {
+  padding: 20px;
+}
+
+.list-container h2 {
+  color: #fff;
+}
+
+.custom-list {
+  list-style: none;
+  padding: 0;
+  max-width: 400px;
+  margin: 20px auto;
+}
+
+.custom-list li {
+  padding: 10px;
+  margin: 5px 0;
+  background-color: #646cff;
+  color: white;
+  border-radius: 4px;
+  font-size: 16px;
+  text-align: left;
+}
+
+.custom-list li:hover {
+  background-color: #535bf2;
+}
+
+@media (prefers-color-scheme: light) {
+  .list-container h2 {
+    color: #333;
+  }
+}
+

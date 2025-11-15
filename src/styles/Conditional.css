@@ -1,0 +1,66 @@
+.conditional-container {
+  padding: 20px;
+}
+
+.conditional-container h2 {
+  color: #fff;
+}
+
+.auth-box {
+  max-width: 400px;
+  margin: 20px auto;
+  padding: 20px;
+  background-color: #2a2a2a;
+  border-radius: 4px;
+  border: 1px solid #555;
+}
+
+.auth-box h3 {
+  color: #fff;
+  margin-bottom: 10px;
+}
+
+.auth-box p {
+  color: #ccc;
+  margin: 10px 0;
+}
+
+.auth-button {
+  width: 100%;
+  padding: 10px;
+  font-size: 16px;
+  border: none;
+  border-radius: 4px;
+  background-color: #646cff;
+  color: white;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.auth-button:hover {
+  opacity: 0.8;
+}
+
+.auth-button.logout {
+  background-color: #ff4444;
+}
+
+@media (prefers-color-scheme: light) {
+  .conditional-container h2 {
+    color: #333;
+  }
+  
+  .auth-box {
+    background-color: #f5f5f5;
+    border-color: #ccc;
+  }
+  
+  .auth-box h3 {
+    color: #333;
+  }
+  
+  .auth-box p {
+    color: #666;
+  }
+}
+
